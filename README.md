@@ -1,3 +1,9 @@
+Hello 👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋.
+
+See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
+
+## Overview
+
 Done:
 
 - [Coursework for AP Computer Science A](https://codeberg.org/edcdecl/apcsa).
@@ -11,4 +17,4 @@ In-progress:
 
 Ideas:
 
-- PE import table verifier: inserts a stub that verifies imports are unchanged, or silently ignores changes by manually resolving imports
+- PE import table verifier: inserts a stub that verifies imports are unchanged, or silently ignores changes by manually resolving imports.
