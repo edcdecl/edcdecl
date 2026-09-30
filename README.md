@@ -6,14 +6,14 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 Done:
 
-- [Coursework for AP Computer Science A](https://codeberg.org/edcdecl/apcsa).
-- [Dump the instruction representation of various Rust x86 disassemblers](https://codeberg.org/edcdecl/instr-dumper).
+- [Coursework for AP Computer Science A (**Java**)](https://codeberg.org/edcdecl/apcsa).
+- [Dump the instruction representation of various Rust x86 disassemblers (**Rust**)](https://codeberg.org/edcdecl/instr-dumper).
 
 In-progress:
 
-- [Crates for constraint solving on propositional logic](https://codeberg.org/edcdecl/proplogtools).
-- Decompiler for MS-DOS binaries.
-- Point-of-sale system.
+- [Crates for constraint solving on propositional logic (**Rust**)](https://codeberg.org/edcdecl/proplogtools).
+- Decompiler for MS-DOS binaries (**Rust**).
+- Point-of-sale system (**Rust**).
 
 Ideas:
 
