@@ -11,6 +11,7 @@ Done:
 
 In-progress:
 
+- [Coursework for classes at UCO (**C++**)](https://codeberg.org/edcdecl/uco).
 - [Crates for constraint solving on propositional logic (**Rust**)](https://codeberg.org/edcdecl/proplogtools).
 - Decompiler for MS-DOS binaries (**Rust**).
 - Point-of-sale system (**Rust**).
