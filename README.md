@@ -18,3 +18,6 @@ In-progress:
 Ideas:
 
 - PE import table verifier: inserts a stub that verifies imports are unchanged, or silently ignores changes by manually resolving imports.
+- x86(-64) assembly linter and preprocessor.
+  - Stack coloring / stack packing to more efficiently allocate variables.
+  - Notifies the user about potential optimizations (jump table, inline strcmp / strchr, algorithm fusion), controlled by directives.
