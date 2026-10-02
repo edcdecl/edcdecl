@@ -8,6 +8,7 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 - [Coursework for AP Computer Science A (**Java**)](https://codeberg.org/edcdecl/apcsa).
 - [Dump the instruction representation of various Rust x86 disassemblers (**Rust**)](https://codeberg.org/edcdecl/instr-dumper).
+- [Generate assembly that pushes a null-terminated string onto the stack (**FASM**)](https://codeberg.org/edcdecl/GENSTACKSTRING).
 
 ### In-progress
 
