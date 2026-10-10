@@ -23,7 +23,7 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 **Target platform**: Windows Embedded POSReady 7, 2 GiB RAM max, 2 core CPU from 2010.
 
-**State**: Requirements and design are being settled.
+**State**: Implementation.
 
 ### Ideas
 
