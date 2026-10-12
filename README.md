@@ -28,6 +28,7 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 ### Ideas
 
 - PE import table verifier: inserts a stub that verifies imports are unchanged, or silently ignores changes by manually resolving imports.
-- x86(-64) assembly linter and preprocessor.
+- x86(-64) assembly linter and preprocessor (very unlikely).
   - Stack coloring / stack packing to more efficiently allocate variables.
   - Notifies the user about potential optimizations (jump table, inline strcmp / strchr, algorithm fusion), controlled by directives.
+- Modernized version of rohitab's API Monitor.
