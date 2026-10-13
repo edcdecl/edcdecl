@@ -12,7 +12,7 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 ### In-progress
 
-- [Coursework for classes at UCO (**C++**)](https://codeberg.org/edcdecl/uco).
+- Coursework for classes at UCO (**C++**).
 - [Crates for constraint solving on propositional logic (**Rust**)](https://codeberg.org/edcdecl/proplogtools).
 
 #### Decompiler for MS-DOS binaries with overlays (**Rust**)
@@ -21,14 +21,15 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 #### Distributed point-of-sale system (**Rust**)
 
-**Target platform**: Windows Embedded POSReady 7, 2 GiB RAM max, 2 core CPU from 2010.
+**Target platform**: Windows Embedded POSReady 7 (x86-64), 2 GiB RAM max, 2 core CPU from 2010.
 
 **State**: Implementation.
 
-### Ideas
+### Ideas, in order of likelihood
 
-- PE import table verifier: inserts a stub that verifies imports are unchanged, or silently ignores changes by manually resolving imports.
-- x86(-64) assembly linter and preprocessor (very unlikely).
-  - Stack coloring / stack packing to more efficiently allocate variables.
-  - Notifies the user about potential optimizations (jump table, inline strcmp / strchr, algorithm fusion), controlled by directives.
-- Modernized version of rohitab's API Monitor.
+1. Document scanning library for Rust. Something like [cyanfish's NAPS2](https://github.com/cyanfish/naps2), but in Rust.
+2. Modernized version of rohitab's API Monitor.
+3. PE import table verifier: inserts a stub that verifies imports are unchanged, or silently ignores changes by manually resolving imports.
+4. x86 assembly linter and preprocessor.
+    - Stack coloring / stack packing to more efficiently allocate variables.
+    - Notifies the user about potential optimizations (jump table, inline strcmp / strchr, algorithm fusion), controlled by directives.
