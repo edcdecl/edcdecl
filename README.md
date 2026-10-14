@@ -28,7 +28,7 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 ### Ideas, in order of likelihood
 
 1. Document scanning library for Rust. Something like [cyanfish's NAPS2](https://github.com/cyanfish/naps2), but in Rust.
-2. Modernized version of rohitab's API Monitor.
+2. Modernized version of [rohitab's API Monitor](http://www.rohitab.com/apimonitor).
 3. PE import table verifier: inserts a stub that verifies imports are unchanged, or silently ignores changes by manually resolving imports.
 4. x86 assembly linter and preprocessor.
     - Stack coloring / stack packing to more efficiently allocate variables.
