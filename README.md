@@ -26,13 +26,16 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 **State**: Implementation.
 
+### Backburner
+
+- [Crates for constraint solving on propositional logic (**Rust**)](https://codeberg.org/edcdecl/proplogtools).
+
 ### Ideas, in order of likelihood
 
 - FPC with LLVM codegen.
   - Modify FPC so it emits something right before codegen, then something can turn that into LLVM IR with the LLVM API.
   - Or, modify FPC so it emits text LLVM IR and give that to clang.
   - Or a middle ground.
-
 - ~~Modernized version of [rohitab's API Monitor](http://www.rohitab.com/apimonitor).~~
   - I don't care about this right now.
 - ~~PE import table verifier: inserts a stub that verifies imports are unchanged, or silently ignores changes by manually resolving imports.~~
@@ -43,7 +46,3 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
   - I don't care about this right now.
 - ~~Document scanning library for Rust. Something like [cyanfish's NAPS2](https://github.com/cyanfish/naps2), but in Rust. TWAIN, WIA, SANE, eSCL, ICA, ISIS.~~
   - I don't care about this right now.
-
-### Backburner
-
-- [Crates for constraint solving on propositional logic (**Rust**)](https://codeberg.org/edcdecl/proplogtools).
