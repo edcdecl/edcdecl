@@ -6,6 +6,7 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 ### Done
 
+- [Restaurant waiting list app (2022-12-17, **C#**)](https://github.com/processor-soft/WaitingList).
 - [Scientific simulation of light based on the idea of light as waves (2024-04-06, **C++**)](https://github.com/edcdecl/LightSim).
 - [Coursework for AP Computer Science A (2025-11-20, **Java**)](https://codeberg.org/edcdecl/apcsa).
 - [Generate assembly that pushes a null-terminated string onto the stack (2025-05-09, **FASM**)](https://codeberg.org/edcdecl/GENSTACKSTRING).
