@@ -38,8 +38,6 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 - PE import table verifier
   - Inserts a stub that verifies imports are unchanged, or sidesteps changes by manually resolving imports
 - x86 assembly linter, preprocessor, and verifier
-  - Stack coloring / stack packing to more efficiently allocate variables
-  - Notifies the user about potential optimizations (jump table, inline strcmp / strchr, algorithm fusion), controlled by directives
 - Document scanning library for Rust
   - Something like [cyanfish's NAPS2](https://github.com/cyanfish/naps2), but in Rust. TWAIN, WIA, SANE, eSCL, ICA, ISIS
 - Decompressor for [PEtite](https://www.un4seen.com/petite/)
