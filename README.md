@@ -15,7 +15,7 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 ### In-progress
 
-- Coursework for classes at UCO (**C++**)
+- Coursework for classes at my school (**C++**)
   - I will probably open-source the libraries I wrote to facilitate assignment completion
 - aphid: Modernized version of [rohitab's API Monitor](http://www.rohitab.com/apimonitor)
 
