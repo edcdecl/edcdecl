@@ -1,6 +1,6 @@
 Hello 👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋.
 
-See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
+See my [Codeberg repositories](https://codeberg.org/edcdecl?tab=repositories) or [GitHub repositories](https://github.com/edcdecl?tab=repositories).
 
 ## Project overviews
 
