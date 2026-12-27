@@ -17,9 +17,6 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 - Coursework for classes at UCO (**C++**)
   - I will probably open-source the libraries I wrote to facilitate assignment completion
-- Minesweeper with an incremental solver for Windows 3.0, 3.1, and modern OSes (**C**, **Rust**)
-- Expression matcher for finding strings (unicode / as a regex) in massive folders
-  - Could be used for finding a string or regex in a code repository
 - Modernized version of [rohitab's API Monitor](http://www.rohitab.com/apimonitor)
 
 ### Backburner
@@ -30,6 +27,9 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 - Distributed point-of-sale system (**Rust**)
   - Architected around deterministic simulation testing
   - To run on Windows Embedded POSReady 7 (x86-64), 2 GiB RAM max, with a 2 core CPU from 2010
+- Minesweeper with an incremental solver for Windows 3.0, 3.1, and modern OSes (**C**, **Rust**)
+- Expression matcher for finding strings (unicode / as a regex) in massive folders
+  - Supposed to be faster than ripgrep by building an index first
 
 ### Ideas
 
