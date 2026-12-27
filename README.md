@@ -8,7 +8,7 @@ See my [repositories](https://codeberg.org/edcdecl?tab=repositories).
 
 - [WaitingList](https://github.com/processor-soft/WaitingList): Restaurant waiting list app (**C#**)
 - ScanningUtilities: Document scanning and filing tools for an auto finance office (**C#**)
-- [LightSim](https://github.com/edcdecl/LightSim/tree/cxx): Scientific simulation of light based on the idea of light as waves (**C++**)
+- [LightSim](https://github.com/edcdecl/LightSim): Scientific simulation of light based on the idea of light as waves (**Rust**)
 - [apcsa](https://codeberg.org/edcdecl/apcsa): Coursework for AP Computer Science A (**Java**)
 - [GENSTACKSTRING](https://codeberg.org/edcdecl/GENSTACKSTRING): Generate assembly that pushes a null-terminated string onto the stack (**FASM**)
 - [instr-dumper](https://codeberg.org/edcdecl/instr-dumper): Dump the instruction representation of various Rust x86 disassemblers (**Rust**)
